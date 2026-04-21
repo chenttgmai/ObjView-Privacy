@@ -1,0 +1,5 @@
+ObjView: 3D ಮಾದರಿ ವೀಕ್ಷಕ
+
+STL ಮತ್ತು OBJ ಅನ್ನು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ವೀಕ್ಷಿಸಿ
+- Advanced rendering via SceneKit
+- Direct document integration

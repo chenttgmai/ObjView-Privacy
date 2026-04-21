@@ -1,0 +1,5 @@
+ObjView: Pregledovalnik 3D modelov
+
+Ogled STL & OBJ brez povezave
+- Advanced rendering via SceneKit
+- Direct document integration

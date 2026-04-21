@@ -1,0 +1,5 @@
+ObjView: 3Dモデルビューア
+
+STLとOBJをオフラインで表示
+- Advanced rendering via SceneKit
+- Direct document integration

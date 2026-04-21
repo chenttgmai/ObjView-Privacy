@@ -1,0 +1,5 @@
+ObjView: Visor 3D
+
+Ver STL y OBJ sin conexión
+- Advanced rendering via SceneKit
+- Direct document integration

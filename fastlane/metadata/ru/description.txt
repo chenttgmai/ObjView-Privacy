@@ -1,0 +1,5 @@
+ObjView: 3D Просмотрщик
+
+Просмотр STL и OBJ офлайн
+- Advanced rendering via SceneKit
+- Direct document integration

@@ -1,0 +1,5 @@
+ObjView: 3D Model Viewer
+
+View STL & OBJ Offline
+- Advanced rendering via SceneKit
+- Direct document integration

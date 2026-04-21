@@ -1,0 +1,5 @@
+ObjView: Visionneuse 3D
+
+Voir STL et OBJ hors ligne
+- Advanced rendering via SceneKit
+- Direct document integration

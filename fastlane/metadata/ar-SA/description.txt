@@ -1,0 +1,5 @@
+ObjView: عارض ثلاثي الأبعاد
+
+عرض STL و OBJ بدون إنترنت
+- Advanced rendering via SceneKit
+- Direct document integration
